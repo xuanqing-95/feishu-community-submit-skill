@@ -1,0 +1,26 @@
+{
+  "form_share_token": "YOUR_FORM_SHARE_TOKEN",
+  "default_channel": "YOUR_DEFAULT_CHANNEL",
+  "identity": "user",
+  "source": {
+    "type": "base-latest",
+    "base_token": "YOUR_BASE_TOKEN",
+    "table_id": "YOUR_TABLE_ID",
+    "view_id": "YOUR_VIEW_ID",
+    "latest_by": ["发布时间", "同步时间"],
+    "fields": {
+      "title": "标题",
+      "link": "知识库链接",
+      "summary": "摘要",
+      "cover": "封面图片"
+    }
+  },
+  "mapping": {
+    "title": "作品标题",
+    "link": "作品链接",
+    "summary": "作品简介",
+    "cover": "上传作品封面图",
+    "channel": "投稿到频道",
+    "disclaimer": "我已阅读并同意版权及免责声明"
+  }
+}

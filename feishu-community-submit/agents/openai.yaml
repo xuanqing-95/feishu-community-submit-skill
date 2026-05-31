@@ -1,0 +1,3 @@
+display_name: Feishu Community Submit
+short_description: Submit Feishu Base, Doc, Wiki, or manual content to a Feishu form.
+default_prompt: Submit the requested Feishu content to the target Feishu form using the configured defaults and channel.

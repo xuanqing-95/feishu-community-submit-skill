@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+submit_config.json
+*.local.json
+.env
